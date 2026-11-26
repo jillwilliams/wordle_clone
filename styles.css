@@ -103,7 +103,9 @@ header h2 {
     font-family: inherit;
     border: 0;
     padding: 0;
-    height: 100px;
+    height: 80px;
+    font-size: 40px;
+    text-shadow: 1px 1px 1px black;
     cursor: pointer;
     background-color: rgb(129,131,132);
     color: rgb(215,218,220);
