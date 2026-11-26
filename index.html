@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="utf-8" Unicode="U+1F334, UTF-8: F0 9F 8C B4" Unicode= "U+1F332, UTF-8: F0 9F 8C B2" Unicode= "U+00A9"  Unicode="U+00A9, UTF-8: C2 A9" Unicode="U+1F440, UTF-8: F0 9F 91 80">
+    <title>Wordle Clone</title>
+    <link HREF="https://fonts.googleapis.com/css?family=Dancing+Script|Indie+Flower|Shadows+Into+Light|Fresca|Nunito|Yoyu|Iceland|Gravitas One|Arial|Yeseva One|Tagesschrift|du+NSW+ACT+Cursive|BenchNine|Birthstone|Creepster|Jolly Lodger|Nosifer|Quicksand" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+    <!-- <script src="https://kit.fontawesome.com/9f71dab2a2.js" crossorigin="anonymous"></script> -->
+    <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/> -->
+
+    <!-- <meta name="keywords" content="”> -->
+</head>
+<body>
+    <div id="container">
+        <div id="game">
+            <header>
+                <h1 class="title">WORDLE</h1>
+                <h2>Guess the word in 6 tries. Each guess must be a valid 5 letter word. Green squares indicate the letter is in the word and is in the right position. Gold indicates the letter is in the word but it is not the correct position. Black indicates the letter is not in the word.</h2>
+                <div class="win-statement"></div>
+            </header>
+            <div id="board-container">
+                <div id="board"></div>
+            </div>
+            <div id="keyboard-container">
+                <div class="keyboard-row">
+                    <button data-key="q">Q</button>
+                    <button data-key="w">W</button>
+                    <button data-key="e">E</button>
+                    <button data-key="r">R</button>
+                    <button data-key="t">T</button>
+                    <button data-key="y">Y</button>
+                    <button data-key="u">U</button>
+                    <button data-key="i">I</button>
+                    <button data-key="o">O</button>
+                    <button data-key="p">P</button>
+                </div>
+                <div class="keyboard-row">
+                    <div class="spacer-half"></div>
+                    <button data-key="a">A</button>
+                    <button data-key="s">S</button>
+                    <button data-key="d">D</button>
+                    <button data-key="f">F</button>
+                    <button data-key="g">G</button>
+                    <button data-key="h">H</button>
+                    <button data-key="j">J</button>
+                    <button data-key="l">L</button>
+                    <div class="spacer-half"></div>
+                </div>
+                <div class="keyboard-row">
+                    <button data-key="enter" class="wide-button">Enter</button>
+                    <button data-key="z">Z</button>
+                    <button data-key="x">X</button>
+                    <button data-key="c">C</button>
+                    <button data-key="v">V</button>
+                    <button data-key="b">B</button>
+                    <button data-key="n">N</button>
+                    <button data-key="m">M</button>
+                    <button data-key="del" class="wide-button">Del</button>
+                </div>
+            </div>        
+        </div>
+    </div>
+
+    
+
+
+
+
+
+
+
+
+    <script src="app.js"></script>
+</body>
+</html>
