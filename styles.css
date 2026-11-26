@@ -12,7 +12,7 @@ body {
 #container {
     display: flex;
     background-color: black;
-    min-height: 110vh;
+    min-height: 140vh;
     align-items: center;
     flex-direction: column;
 }
