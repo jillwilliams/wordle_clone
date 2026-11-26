@@ -12,7 +12,7 @@ body {
 #container {
     display: flex;
     background-color: black;
-    min-height: 100vh;
+    min-height: 110vh;
     align-items: center;
     flex-direction: column;
 }
@@ -25,8 +25,9 @@ body {
     flex-direction: column;
 }
 
+/* statement output */
 .win-statement {
-    font-size: 30px;
+    font-size: 35px;
     color: gold;
     text-align: center;
     margin: 20px;
@@ -35,15 +36,16 @@ body {
 /* text: wordle */
 header {
     border-bottom: 1px solid rgb(58,58,60);
+    margin-top: 20px;
 }
 
 /* directions */
 header h2 {
     max-width: 500px;
-    margin: 20px;
+    margin: 30px;
 }
 
-/*  */
+/* text: wordle */
 .title {
     color: gainsboro;
     font-size: 40px;
@@ -67,6 +69,7 @@ header h2 {
     grid-gap: 5px;
     padding: 10px;
     box-sizing: border-box;
+    margin-top: 20px;
 }
 
 /* the squares and letters in them */
@@ -85,7 +88,7 @@ header h2 {
 /* the qwerty keyboard */
 #keyboard-container {
     height: 200px;
-    margin-top: 40px;
+    margin-top: 20px;
 }
 
 .keyboard-row {
@@ -100,14 +103,13 @@ header h2 {
     font-family: inherit;
     border: 0;
     padding: 0;
-    height: 80px;
-    /* width: 80px; */
+    height: 100px;
     cursor: pointer;
     background-color: rgb(129,131,132);
     color: rgb(215,218,220);
     flex-grow: 1;
     text-transform: uppercase;
-    margin-right: 6px;
+    margin-right: 8px;
     border-radius: 4px;
     user-select: none;
 }
