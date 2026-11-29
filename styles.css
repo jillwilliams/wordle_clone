@@ -1,6 +1,9 @@
 * {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
+    user-select: none;
+    -webkit-user-select: none;
 }
 
 body {
@@ -70,6 +73,10 @@ header h2 {
     padding: 10px;
     box-sizing: border-box;
     margin-top: 20px;
+
+    max-height: 80dvh;
+    max-width: 80dvh;
+    
 }
 
 /* the squares and letters in them */
