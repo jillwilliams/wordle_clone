@@ -1,5 +1,5 @@
 document.addEventListener("DOMContentLoaded", () => {
-    const wordList = ["dairy", "kneel", "sneer", "spicy", "fairy","happy","still","aroma","aloha","cobra","ninja","mocha","pasta","salsa","zebra","scuba","sauna","quota","sauce","polka","pizza","extra","alpha","tense","dense","fence","heart","frisk","radio","arrow","ghost"];
+    const wordList = ["dairy", "kneel", "sneer", "spicy", "fairy","happy","still","aroma","aloha","cobra","ninja","mocha","pasta","salsa","zebra","scuba","sauna","quota","sauce","polka","pizza","extra","alpha","tense","dense","fence","heart","frisk","radio","arrow","ghost","alone","above","april","brain","ferry","woozy","evict","edict","truck","salad","scram","shirt","skill"];
     let word = "";
     let guessedWords = [[]];
     let availableSpace = 1;
