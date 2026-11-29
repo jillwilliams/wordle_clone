@@ -97,7 +97,6 @@ header h2 {
     height: 200px;
     width: 800px;
     margin-top: 20px;
-    /* margin-left: 90px;  */
 }
 
 .keyboard-row {
@@ -112,8 +111,8 @@ header h2 {
     font-family: inherit;
     border: 0;
     padding: 0;
-    height: 80px;
-    width: 60px;
+    height: 100px;
+    width: 80px;
     font-size: 40px;
     text-shadow: 1px 1px 1px black;
     cursor: pointer;
