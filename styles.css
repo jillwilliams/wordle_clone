@@ -17,7 +17,7 @@ html, body {
 #container {
     display: flex;
     background-color: black;
-    min-height: 140vh;
+    min-height: 160vh;
     align-items: center;
     flex-direction: column;
 }
@@ -82,8 +82,8 @@ header h2 {
 /* the squares and letters in them */
 .square {
     border: 2px solid rgb(58,58,60);
-    min-width: 120px;
-    min-height: 120px;
+    min-width: 140px;
+    min-height: 140px;
     font-size: 60px;
     color: gainsboro;
     display: flex;
@@ -95,9 +95,9 @@ header h2 {
 /* the qwerty keyboard */
 #keyboard-container {
     height: 200px;
-    width: 600px;
+    width: 800px;
     margin-top: 20px;
-    margin-left: 100px; 
+    /* margin-left: 90px;  */
 }
 
 .keyboard-row {
@@ -134,9 +134,9 @@ header h2 {
     flex-grow: 0.5;
 }
 
-@media screen and (max-width: 768px) {
+/* @media screen and (max-width: 768px) {
     /* the qwerty keyboard */
-    #keyboard-container {
+    /* #keyboard-container {
         height: 400px;
         width: 500px;
         margin-left: 0px;
@@ -145,5 +145,5 @@ header h2 {
         height: 80px;
         width: 40px;
         font-size: 40px;
-    }
-}
+    } */
+/* } */ 
