@@ -17,7 +17,7 @@ html, body {
 #container {
     display: flex;
     background-color: black;
-    min-height: 160vh;
+    min-height: 180vh;
     align-items: center;
     flex-direction: column;
 }
@@ -111,8 +111,8 @@ header h2 {
     font-family: inherit;
     border: 0;
     padding: 0;
-    height: 100px;
-    width: 80px;
+    height: 120px;
+    width: 100px;
     font-size: 40px;
     text-shadow: 1px 1px 1px black;
     cursor: pointer;
