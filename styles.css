@@ -42,7 +42,7 @@ html, body {
 header {
     /* border-bottom: 1px solid rgb(58,58,60); */
     margin-top: 10px;
-    margin-left: -65px;
+    /* margin-left: -65px; */
 }
 
 /* directions */
@@ -67,7 +67,7 @@ header h2 {
     flex-grow: 1;
     margin-top: 20px;
     width: 50dvh;
-    height: 50dvh;
+    height: 50dvh; 
 }
 
 /* the gameboard */
@@ -100,7 +100,7 @@ header h2 {
     height: 200px;
     width: 600px;
     margin: 20px auto;
-    margin-left: -40px;
+    /* margin-left: -40px; */
 }
 
 .keyboard-row {
