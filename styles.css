@@ -42,7 +42,7 @@ html, body {
 header {
     /* border-bottom: 1px solid rgb(58,58,60); */
     margin-top: 10px;
-    margin-left: -70px;
+    margin-left: -65px;
 }
 
 /* directions */
@@ -65,7 +65,7 @@ header h2 {
     justify-content: center;
     align-items: center;
     flex-grow: 1;
-    margin-top: 50px;
+    margin-top: 20px;
     width: 50dvh;
     height: 50dvh;
 }
@@ -77,8 +77,9 @@ header h2 {
     grid-gap: 5px;
     padding: 10px;
     box-sizing: border-box;
-    margin-top: 20px;
-    margin-bottom: 40px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    
 }
 
 /* the squares and letters in them */
@@ -99,7 +100,7 @@ header h2 {
     height: 200px;
     width: 600px;
     margin: 20px auto;
-    margin-left: -70px;
+    margin-left: -40px;
 }
 
 .keyboard-row {
@@ -125,11 +126,9 @@ header h2 {
     text-transform: uppercase;
     margin-right: 8px;
     border-radius: 4px;
-    user-select: none;
 }
 
 .keyboard-row button.wide-button {
-    /* flex-grow: 1.5; */
     width: 80px;
     font-size: 30px;
 }
