@@ -17,14 +17,15 @@ html, body {
 #container {
     display: flex;
     background-color: black;
-    min-height: 120vh;
+    min-height: 140vh;
     align-items: center;
     flex-direction: column;
 }
 
+/* game div */
 #game {
     width: 100%;
-    max-width: 500px;
+    max-width: 800px;
     height: 100%;
     display: flex;
     flex-direction: column;
@@ -81,9 +82,9 @@ header h2 {
 /* the squares and letters in them */
 .square {
     border: 2px solid rgb(58,58,60);
-    min-width: 80px;
-    min-height: 80px;
-    font-size: 50px;
+    min-width: 120px;
+    min-height: 120px;
+    font-size: 60px;
     color: gainsboro;
     display: flex;
     justify-content: center;
@@ -96,7 +97,7 @@ header h2 {
     height: 200px;
     width: 600px;
     margin-top: 20px;
-    margin-left: -40px;
+    margin-left: 100px; 
 }
 
 .keyboard-row {
@@ -112,7 +113,7 @@ header h2 {
     border: 0;
     padding: 0;
     height: 80px;
-    width: 40px;
+    width: 60px;
     font-size: 40px;
     text-shadow: 1px 1px 1px black;
     cursor: pointer;
