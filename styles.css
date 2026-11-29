@@ -73,10 +73,6 @@ header h2 {
     padding: 10px;
     box-sizing: border-box;
     margin-top: 20px;
-
-    max-height: 80dvh;
-    max-width: 80dvh;
-    
 }
 
 /* the squares and letters in them */
@@ -95,7 +91,9 @@ header h2 {
 /* the qwerty keyboard */
 #keyboard-container {
     height: 200px;
-    margin-top: 20px;
+    width: 600px;
+    margin: 20px auto;
+    margin-left: -50px;
 }
 
 .keyboard-row {
@@ -111,6 +109,7 @@ header h2 {
     border: 0;
     padding: 0;
     height: 80px;
+    width: 40px;
     font-size: 40px;
     text-shadow: 1px 1px 1px black;
     cursor: pointer;
@@ -124,9 +123,25 @@ header h2 {
 }
 
 .keyboard-row button.wide-button {
-    flex-grow: 1.5;
+    /* flex-grow: 1.5; */
+    width: 80px;
+    font-size: 30px;
 }
 
 .spacer-half {
     flex-grow: 0.5;
+}
+
+@media screen and (max-width: 768px) {
+    /* the qwerty keyboard */
+    #keyboard-container {
+        height: 200px;
+        width: 500px;
+        margin-left: 0px;
+    }
+    .keyboard-row button {
+        height: 80px;
+        width: 40px;
+        font-size: 40px;
+    }
 }
