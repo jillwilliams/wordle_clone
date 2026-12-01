@@ -53,7 +53,7 @@ header h2 {
 
 /* text: wordle */
 .title {
-    color: red;
+    color: blue;
     font-size: 40px;
     margin: 10px 0px;
     text-align: center;
@@ -272,19 +272,19 @@ header h2 {
 }
 
 
-/* iphone*/
+/* iphone se */
 @media screen and (max-width: 375px) {
     /* the qwerty keyboard */
     #keyboard-container {
-        height: 500px;
+        height: 300px;
         width: 350px;
         margin-left: auto;
         margin-right: auto;
     }
     .keyboard-row button {
-        height: 50px;
+        height: 40px;
         width: 40px;
-        font-size: 40px;
+        font-size: 30px;
     } 
     .keyboard-row button.wide-button {
         width: 40px;
@@ -303,7 +303,7 @@ header h2 {
         border: 2px solid rgb(58,58,60);
         min-width: 60px;
         min-height: 60px;
-        font-size: 40px;
+        font-size: 30px;
         color: gainsboro;
         display: flex;
         justify-content: center;
@@ -313,7 +313,7 @@ header h2 {
     #container {
         display: flex;
         background-color: black;
-        min-height: 100vh;
+        min-height: 90vh;
         align-items: center;
         flex-direction: column;
     }
