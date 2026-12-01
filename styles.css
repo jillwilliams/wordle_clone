@@ -8,8 +8,8 @@ html, body {
     width: 100%;
     height: 100%;
     /* overflow: hidden; */
-    /* touch-action: none;
-    user-select: none; */
+    touch-action: none;
+    user-select: none;
     font-family: "Iceland";
     color: white;
 }
@@ -53,7 +53,7 @@ header h2 {
 
 /* text: wordle */
 .title {
-    color: gold;
+    color: gainsboro;
     font-size: 40px;
     margin: 10px 0px;
     text-align: center;
@@ -133,9 +133,9 @@ header h2 {
     flex-grow: 0.5;
 }
 
-/* @media screen and (max-width: 768px) {
+@media screen and (max-width: 768px) {
     /* the qwerty keyboard */
-    /* #keyboard-container {
+    #keyboard-container {
         height: 400px;
         width: 500px;
         margin-left: 0px;
@@ -144,5 +144,8 @@ header h2 {
         height: 80px;
         width: 40px;
         font-size: 40px;
-    } */
-/* } */ 
+    } 
+}
+
+
+
