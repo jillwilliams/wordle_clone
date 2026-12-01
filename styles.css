@@ -53,7 +53,7 @@ header h2 {
 
 /* text: wordle */
 .title {
-    color: gainsboro;
+    color: red;
     font-size: 40px;
     margin: 10px 0px;
     text-align: center;
