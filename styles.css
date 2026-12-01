@@ -8,8 +8,8 @@ html, body {
     width: 100%;
     height: 100%;
     /* overflow: hidden; */
-    touch-action: none;
-    user-select: none;
+    /* touch-action: none;
+    user-select: none; */
     font-family: "Iceland";
     color: white;
 }
@@ -53,7 +53,7 @@ header h2 {
 
 /* text: wordle */
 .title {
-    color: gainsboro;
+    color: hotpink;
     font-size: 40px;
     margin: 10px 0px;
     text-align: center;
@@ -133,6 +133,7 @@ header h2 {
     flex-grow: 0.5;
 }
 
+/* samsung */
 @media screen and (max-width: 768px) {
     /* the qwerty keyboard */
     #keyboard-container {
@@ -147,5 +148,127 @@ header h2 {
     } 
 }
 
+/* iphone 16 */
+@media screen and (max-width: 393px) {
+    /* the qwerty keyboard */
+    #keyboard-container {
+        height: 300px;
+        width: 360px;
+        margin-left: 20px;
+    }
+    .keyboard-row button {
+        height: 60px;
+        width: 20px;
+        font-size: 20px;
+    } 
+    /* game div */
+    #game {
+        width: 100%;
+        max-width: 380px;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+    }
+    .keyboard-row button.wide-button {
+        width: 40px;
+        font-size: 15px;
+    }
+    /* game div */
+    #game {
+        width: 100%;
+        max-width: 380px;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+    }
+    /* the squares and letters in them */
+    .square {
+        border: 2px solid rgb(58,58,60);
+        min-width: 60px;
+        min-height: 60px;
+        font-size: 60px;
+        color: gainsboro;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-transform: uppercase;
+    }
+    #container {
+        display: flex;
+        background-color: black;
+        min-height: 110vh;
+        align-items: center;
+        flex-direction: column;
+    }
+}
 
 
+/* ipad */
+@media screen and (max-width: 1032px) {
+    /* the qwerty keyboard */
+    #keyboard-container {
+        height: 500px;
+        width: 600px;
+        margin-left: 50px;
+    }
+    .keyboard-row button {
+        height: 60px;
+        width: 20px;
+        font-size: 40px;
+    } 
+    .keyboard-row button.wide-button {
+        width: 40px;
+        font-size: 25px;
+    }
+    /* game div */
+    #game {
+        width: 100%;
+        max-width: 900px;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+    }
+    /* the squares and letters in them */
+    .square {
+        border: 2px solid rgb(58,58,60);
+        min-width: 90px;
+        min-height: 90px;
+        font-size: 60px;
+        color: gainsboro;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-transform: uppercase;
+    }
+    #container {
+        display: flex;
+        background-color: black;
+        min-height: 120vh;
+        align-items: center;
+        flex-direction: column;
+        margin-left: -100px;
+    }
+    /* text: wordle */
+    .title {
+        font-size: 40px;
+        margin: 10px 0px;
+        margin-left: -240px;
+        text-align: center;
+    }
+    /* the gameboard */
+    #board {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        grid-gap: 5px;
+        padding: 10px;
+        box-sizing: border-box;
+        margin-top: 10px;
+        margin-bottom: 20px;
+        margin-left: -220px;
+    }
+    /* text: wordle */
+    header {
+        border-bottom: 1px solid rgb(58,58,60);
+        margin-top: 10px;
+    }
+}
