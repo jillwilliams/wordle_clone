@@ -133,76 +133,7 @@ header h2 {
     flex-grow: 0.5;
 }
 
-/* samsung */
-@media screen and (max-width: 768px) {
-    /* the qwerty keyboard */
-    #keyboard-container {
-        height: 400px;
-        width: 500px;
-        margin-left: 0px;
-    }
-    .keyboard-row button {
-        height: 80px;
-        width: 40px;
-        font-size: 40px;
-    } 
-}
-
-/* iphone 16 */
-@media screen and (max-width: 393px) {
-    /* the qwerty keyboard */
-    #keyboard-container {
-        height: 300px;
-        width: 360px;
-        margin-left: 20px;
-    }
-    .keyboard-row button {
-        height: 60px;
-        width: 20px;
-        font-size: 20px;
-    } 
-    /* game div */
-    #game {
-        width: 100%;
-        max-width: 380px;
-        height: 100%;
-        display: flex;
-        flex-direction: column;
-    }
-    .keyboard-row button.wide-button {
-        width: 40px;
-        font-size: 15px;
-    }
-    /* game div */
-    #game {
-        width: 100%;
-        max-width: 380px;
-        height: 100%;
-        display: flex;
-        flex-direction: column;
-    }
-    /* the squares and letters in them */
-    .square {
-        border: 2px solid rgb(58,58,60);
-        min-width: 60px;
-        min-height: 60px;
-        font-size: 60px;
-        color: gainsboro;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        text-transform: uppercase;
-    }
-    #container {
-        display: flex;
-        background-color: black;
-        min-height: 110vh;
-        align-items: center;
-        flex-direction: column;
-    }
-}
-
-
+/* ============================================= */
 /* ipad pro*/
 @media screen and (max-width: 1032px) {
     /* the qwerty keyboard */
@@ -271,13 +202,29 @@ header h2 {
     }
 }
 
+/* =============================================== */
+/* samsung */
+@media screen and (max-width: 768px) {
+    /* the qwerty keyboard */
+    #keyboard-container {
+        height: 400px;
+        width: 500px;
+        margin-left: 0px;
+    }
+    .keyboard-row button {
+        height: 80px;
+        width: 40px;
+        font-size: 40px;
+    } 
+}
 
-/* iphone se */
-@media screen and (max-width: 375px) {
+/* ========================================= */
+/* iphone 16 pro */
+@media screen and (max-width: 440px) {
     /* the qwerty keyboard */
     #keyboard-container {
         height: 300px;
-        width: 350px;
+        width: 360px;
         margin-left: auto;
         margin-right: auto;
     }
@@ -313,7 +260,7 @@ header h2 {
     #container {
         display: flex;
         background-color: black;
-        min-height: 90vh;
+        min-height: 100vh;
         align-items: center;
         flex-direction: column;
     }
@@ -340,6 +287,62 @@ header h2 {
     }
 }
 
+/* ======================================== */
+/* iphone 16 */
+@media screen and (max-width: 393px) {
+    /* the qwerty keyboard */
+    #keyboard-container {
+        height: 300px;
+        width: 360px;
+        margin-left: 20px;
+    }
+    .keyboard-row button {
+        height: 60px;
+        width: 20px;
+        font-size: 20px;
+    } 
+    /* game div */
+    #game {
+        width: 100%;
+        max-width: 380px;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+    }
+    .keyboard-row button.wide-button {
+        width: 40px;
+        font-size: 15px;
+    }
+    /* game div */
+    #game {
+        width: 100%;
+        max-width: 380px;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+    }
+    /* the squares and letters in them */
+    .square {
+        border: 2px solid rgb(58,58,60);
+        min-width: 60px;
+        min-height: 60px;
+        font-size: 60px;
+        color: gainsboro;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-transform: uppercase;
+    }
+    #container {
+        display: flex;
+        background-color: black;
+        min-height: 110vh;
+        align-items: center;
+        flex-direction: column;
+    }
+}
+
+/* ======================================== */
 /* iphone 15 */
 @media screen and (max-width: 393px) and (orientation: portrait) {
     /* the qwerty keyboard */
@@ -408,12 +411,13 @@ header h2 {
     }
 }
 
-/* iphone 16 pro */
-@media screen and (max-width: 440px) {
+/* ================================= */
+/* iphone se */
+@media screen and (max-width: 375px) {
     /* the qwerty keyboard */
     #keyboard-container {
         height: 300px;
-        width: 360px;
+        width: 350px;
         margin-left: auto;
         margin-right: auto;
     }
@@ -449,7 +453,7 @@ header h2 {
     #container {
         display: flex;
         background-color: black;
-        min-height: 100vh;
+        min-height: 90vh;
         align-items: center;
         flex-direction: column;
     }
@@ -474,6 +478,6 @@ header h2 {
         border-bottom: 1px solid rgb(58,58,60);
         margin-top: 10px;
     }
-
-
 }
+
+
